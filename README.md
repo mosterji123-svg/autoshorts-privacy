@@ -1,0 +1,1 @@
+AutoShorts Personal Tool - Privacy Policy - This app accesses YouTube API only to upload videos to the owner own channel. No third-party user data is collected or shared.
